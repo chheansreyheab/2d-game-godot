@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c1gypi3f18jkc"]
+
+[ext_resource type="Texture2D" uid="uid://i4ntqepx47an" path="res://Jump (32x32).png" id="1_nrcqd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig48j"]
+size = Vector2(20.333334, 25.000002)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1598711249]
+scale = Vector2(3, 3)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1356941749]
+texture_filter = 1
+position = Vector2(0.33333302, -1)
+scale = Vector2(0.875, 0.875)
+texture = ExtResource("1_nrcqd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=952767679]
+position = Vector2(-0.16666698, 0.8333335)
+shape = SubResource("RectangleShape2D_ig48j")
